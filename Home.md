@@ -1,1 +1,1 @@
-Welcome to the solo wiki!
+BlocklyProp Solo project is an implementation of the Google Blockly project.
